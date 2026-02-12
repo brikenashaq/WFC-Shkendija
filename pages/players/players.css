@@ -1,0 +1,153 @@
+.first-team{
+  nav {
+      background-color: #780a0a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+  nav a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+  }
+
+  nav a:hover {
+  background-color: #eb5d5d;
+  }
+}
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  color: #a91b1b; 
+  margin-top: 25px;
+  margin-bottom: 20px; 
+  text-transform: uppercase; 
+  letter-spacing: 1px; 
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); 
+}
+   
+.category-container {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  padding: 0 20px; 
+  display: flex;
+  flex-direction: column; /* Align items vertically */
+}
+   
+#goalkeepers,
+#defenders,
+#midfielders,  
+#forwards,
+#coaching-staff
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 50px;    
+  margin-bottom: 10px;
+}  
+     
+.category-container h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  color: #070608;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;        
+}
+           
+.players{  
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-column-gap: 30px;
+  grid-row-gap: 27px;                           
+}
+   
+.player {
+    display: flex;
+    flex-direction: column;
+    height: 100%; 
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.15);
+    align-items: center;
+    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out; /* Smooth transition for color change */
+}
+   
+.player:hover {
+   color: rgb(165, 144, 144);
+   background-color: #ded1d1;
+}
+               
+.player img{
+      width: 300px;
+       height: 256px;
+       margin: 15px 15px 0px 15px;
+}
+.player-info {
+       margin: 16px 15px;
+       padding: 20px;
+       border-radius: 8px; 
+       background-color: #f9f9f9; 
+       box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+               
+.player-info h3 {
+       margin: 10px 0;
+       font-size: 1.2em; 
+       color: #1d0c3b;
+}
+               
+.player-info p {
+       margin: 15px 0;
+       text-align: justify;
+}
+               
+.player-info .link-button {
+       display: inline-block; 
+       /* Make the button inline */
+       padding: 10px 20px; 
+       background-color: #990011; 
+       color: white; 
+       text-decoration: none; 
+       border-radius: 4px; 
+       transition: background-color 0.3s; 
+}
+               
+.player-info .link-button:hover {
+   background-color: #c5051c; 
+   }
+   
+.read-more-button {
+    display: inline-block; 
+    padding: 10px 20px; 
+    background-color: #990011; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 4px; 
+    transition: background-color 0.3s; 
+    border: none;
+   }
+
+   .read-more-button:hover {
+    background-color: #c5051c; 
+   }
+
+   @media only screen and (max-width: 500px) {
+    .players {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      width: 90vw;
+      max-width: 1200px;
+    }
+  }

@@ -1,0 +1,86 @@
+h1{
+    color: white;
+}
+.club-section{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #fff;
+    font-size: 24px;
+  }
+
+   .club-title {
+    text-align: center;
+    color: #1d0c3b;
+    margin-top: 50px;
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-family: "Poetsen One", sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+ 
+   .club-subtitle{
+    font-family:"Reddit Mono",sans-serif ;
+    text-align: center; 
+    color: #1d0c3b; 
+    font-size: 24px; 
+    font-weight: bold; 
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .club-section img {
+    display: block;
+    margin: 20px auto; 
+    max-width: 80%; 
+    border-radius: 10px; 
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1); 
+}
+
+  .club-history {
+    max-width: 80%; /* the max-width to match image width */
+    margin: 0 auto; 
+    text-align: justify; 
+    color: #323232; 
+    line-height: 1.6; 
+    margin-top: 20px; 
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; 
+    font-size: 16px; 
+    font-weight: 400; 
+    letter-spacing: 0.08px; 
+    padding: 20px; 
+    border-radius: 10px; 
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1); 
+  }
+  .club-section h4 {
+    font-size: 24px; 
+    font-weight: 600; 
+    color: #ca6464; 
+    background-color: #f4f4f4; 
+    padding: 10px 15px; 
+    border-radius: 8px; 
+    margin-top: 30px;
+    margin-bottom: 10px; 
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1); 
+    text-align: center; 
+  }
+ 
+   .club-section small {
+    display: block; 
+    text-align: center; 
+    color: #555; 
+    margin-top: -15px;
+    font-size: 14px; 
+}
+
+  /* Additional styling for responsiveness */
+  @media only screen and (max-width: 768px) {
+    .club-section h4 {
+      font-size: 20px; 
+      margin-top: 20px; 
+      margin-bottom: 5px; 
+      padding: 8px 12px; 
+    }
+  }
